@@ -9,7 +9,7 @@
 	(paper "A4")
 	(title_block
 		(date "2026-12-10")
-		(rev "v6.2")
+		(rev "v1")
 	)
 	(layers
 		(0 "F.Cu" signal)
@@ -22770,7 +22770,7 @@
 			)
 		)
 	)
-	(gr_text "WORKSHOP-DIY - ID-02\n10/12/2026\n2wd_camera_robot_neo v6.2"
+	(gr_text "WORKSHOP-DIY - ID-02\n10/12/2026\n2wd_camera_robot_neo v1"
 		(at 107.81 120.57 0)
 		(layer "F.SilkS")
 		(uuid "08eff922-46ff-44fe-b524-8b769a8559d6")
@@ -23179,7 +23179,7 @@
 			(justify mirror)
 		)
 	)
-	(gr_text "WORKSHOP-DIY - ID-02\n10/12/2026\n2wd_camera_robot_neo v6.2"
+	(gr_text "WORKSHOP-DIY - ID-02\n10/12/2026\n2wd_camera_robot_neo v1"
 		(at 126.94 120.74 0)
 		(layer "B.SilkS")
 		(uuid "fd4b8639-0c98-4e19-9abb-336e389e5efa")

@@ -6,7 +6,7 @@
 	(paper "A3")
 	(title_block
 		(date "2026-12-10")
-		(rev "v6.2")
+		(rev "v1")
 	)
 	(lib_symbols
 		(symbol "02_SK12D07VG4:SK12D07VG4"
@@ -6969,7 +6969,7 @@
 		)
 		(uuid "a0d6c918-4669-4cc6-9a91-0cddd64f355f")
 	)
-	(text "v6.2 NeoPixels: one chain on GPIO4 (esp32_io_04). Net neo_NN = data into chain LED NN.\nFirmware index: 0 D3, 1 D2 | 2-9 green ring | 10 D6, 11 D1 | 12-19 yellow ring.\nBoard: each back LED sits exactly under a front LED; all parts assembled by JLC.\nGreen ring front: D3 centre, D4 top, D9 right, D13 bottom, D19 left.\nGreen ring back: D2 centre, D21 top, D7 right, D11 bottom, D15 left.\nYellow ring front: D6 centre, D5 top, D10 right, D14 bottom, D20 left.\nYellow ring back: D1 centre, D22 top, D8 right, D12 bottom, D17 left.\n100 nF caps sit on the ring diagonals, each shared by 2 same-side LEDs:\ngreen front C1, C6, C10 / back C3, C9, C13; yellow front C2, C7, C11 / back C5, C8, C16."
+	(text "v1 NeoPixels: one chain on GPIO4 (esp32_io_04). Net neo_NN = data into chain LED NN.\nFirmware index: 0 D3, 1 D2 | 2-9 green ring | 10 D6, 11 D1 | 12-19 yellow ring.\nBoard: each back LED sits exactly under a front LED; all parts assembled by JLC.\nGreen ring front: D3 centre, D4 top, D9 right, D13 bottom, D19 left.\nGreen ring back: D2 centre, D21 top, D7 right, D11 bottom, D15 left.\nYellow ring front: D6 centre, D5 top, D10 right, D14 bottom, D20 left.\nYellow ring back: D1 centre, D22 top, D8 right, D12 bottom, D17 left.\n100 nF caps sit on the ring diagonals, each shared by 2 same-side LEDs:\ngreen front C1, C6, C10 / back C3, C9, C13; yellow front C2, C7, C11 / back C5, C8, C16."
 		(exclude_from_sim no)
 		(at 302.26 69.85 0)
 		(effects
