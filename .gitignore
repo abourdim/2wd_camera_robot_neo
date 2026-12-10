@@ -1,0 +1,9 @@
+# KiCad local and generated files
+*-backups/
+_autosave-*
+*.lck
+fp-info-cache
+*.kicad_prl
+
+# Stale project file from before the rename
+esp32_cam_plugin.kicad_pro
