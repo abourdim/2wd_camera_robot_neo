@@ -83,7 +83,7 @@
 			(mirror no)
 			(drillshape 0)
 			(scaleselection 1)
-			(outputdirectory "gerber_2wd_camera_robot")
+			(outputdirectory "gerber_2wd_camera_robot_neo")
 		)
 	)
 	(net 0 "")
@@ -219,7 +219,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/6376ba66-fb75-4640-8a2d-38b13d66a4de")
 		(sheetname "/")
-		(sheetfile "2wd_camera_robot.kicad_sch")
+		(sheetfile "2wd_camera_robot_neo.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261252 0.735)
@@ -471,7 +471,7 @@
 		)
 		(path "/1269ef17-6fe7-4cb5-9118-3c7d3c1978cb")
 		(sheetname "/")
-		(sheetfile "2wd_camera_robot.kicad_sch")
+		(sheetfile "2wd_camera_robot_neo.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start 4.4 2.2)
@@ -697,7 +697,7 @@
 		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/70033674-4692-4e65-804a-55b1aafdcbd8")
 		(sheetname "/")
-		(sheetfile "2wd_camera_robot.kicad_sch")
+		(sheetfile "2wd_camera_robot_neo.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start 4.06 6.36)
@@ -1111,7 +1111,7 @@
 		)
 		(path "/94aca91f-b014-43aa-862c-a115e0530a60")
 		(sheetname "/")
-		(sheetfile "2wd_camera_robot.kicad_sch")
+		(sheetfile "2wd_camera_robot_neo.kicad_sch")
 		(attr through_hole exclude_from_pos_files)
 		(fp_line
 			(start -13 -14)
@@ -1437,7 +1437,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/f6f72cfe-49a2-43b3-9dc8-a9dddaedb189")
 		(sheetname "/")
-		(sheetfile "2wd_camera_robot.kicad_sch")
+		(sheetfile "2wd_camera_robot_neo.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 -0.735)
@@ -1601,7 +1601,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/66764897-ddbd-44f1-b45b-201b6ca81776")
 		(sheetname "/")
-		(sheetfile "2wd_camera_robot.kicad_sch")
+		(sheetfile "2wd_camera_robot_neo.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261252 -0.735)
@@ -1766,7 +1766,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/04577491-db31-488b-aca7-88f09bb88048")
 		(sheetname "/")
-		(sheetfile "2wd_camera_robot.kicad_sch")
+		(sheetfile "2wd_camera_robot_neo.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 -0.735)
@@ -1957,7 +1957,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/9c4dba34-f838-4f01-9059-0e6d144e47c8")
 		(sheetname "/")
-		(sheetfile "2wd_camera_robot.kicad_sch")
+		(sheetfile "2wd_camera_robot_neo.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 0.735)
@@ -2135,7 +2135,7 @@
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/ec92dd0b-e90f-4c4d-a11e-a989113d39b4")
 		(sheetname "/")
-		(sheetfile "2wd_camera_robot.kicad_sch")
+		(sheetfile "2wd_camera_robot_neo.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start 1 -0.96)
@@ -2339,7 +2339,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/de009e7d-2133-474c-ba78-a5dea9ca907f")
 		(sheetname "/")
-		(sheetfile "2wd_camera_robot.kicad_sch")
+		(sheetfile "2wd_camera_robot_neo.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261252 0.735)
@@ -2504,7 +2504,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/671629e5-663a-4b4d-ad82-d6fd4a0e2dd1")
 		(sheetname "/")
-		(sheetfile "2wd_camera_robot.kicad_sch")
+		(sheetfile "2wd_camera_robot_neo.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 -0.735)
@@ -2695,7 +2695,7 @@
 		(property ki_fp_filters "*SO*3.9x4.*P1.27mm*EP2.4*x3.3*mm*")
 		(path "/21861da6-6445-4911-88b9-e6dab2e13ae7")
 		(sheetname "/")
-		(sheetfile "2wd_camera_robot.kicad_sch")
+		(sheetfile "2wd_camera_robot_neo.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -2.06 -2.56)
@@ -3193,7 +3193,7 @@
 		)
 		(path "/177c7af1-ddd0-44aa-90d6-7377e6d2a0d7")
 		(sheetname "/")
-		(sheetfile "2wd_camera_robot.kicad_sch")
+		(sheetfile "2wd_camera_robot_neo.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -3.65 -2.75)
@@ -3454,7 +3454,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/670ba3d6-3a2b-48e7-9f97-1c39e8595b65")
 		(sheetname "/")
-		(sheetfile "2wd_camera_robot.kicad_sch")
+		(sheetfile "2wd_camera_robot_neo.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261253 -0.735)
@@ -3608,7 +3608,7 @@
 		)
 		(path "/62393c68-f22f-4ede-ac21-356716494c05")
 		(sheetname "/")
-		(sheetfile "2wd_camera_robot.kicad_sch")
+		(sheetfile "2wd_camera_robot_neo.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -3.65 -2.75)
@@ -3869,7 +3869,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/88c7a89d-c5a1-4e4a-89ad-9948b2b5ad80")
 		(sheetname "/")
-		(sheetfile "2wd_camera_robot.kicad_sch")
+		(sheetfile "2wd_camera_robot_neo.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261253 -0.735001)
@@ -4106,7 +4106,7 @@
 		)
 		(path "/a9c69dc6-e170-43ff-a931-92f057830daf")
 		(sheetname "/")
-		(sheetfile "2wd_camera_robot.kicad_sch")
+		(sheetfile "2wd_camera_robot_neo.kicad_sch")
 		(attr through_hole exclude_from_pos_files)
 		(fp_line
 			(start -2.07 -22.36)
@@ -4469,7 +4469,7 @@
 		(property ki_fp_filters "SW*Omron*B3FS*")
 		(path "/d7c201ba-5c1e-4d07-b47b-82d6c7382f2a")
 		(sheetname "/")
-		(sheetfile "2wd_camera_robot.kicad_sch")
+		(sheetfile "2wd_camera_robot_neo.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -5.1 -3.3)
@@ -4829,7 +4829,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/f9f41b98-c6a8-4377-a86b-843b19e6248c")
 		(sheetname "/")
-		(sheetfile "2wd_camera_robot.kicad_sch")
+		(sheetfile "2wd_camera_robot_neo.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261252 0.735)
@@ -5020,7 +5020,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/e7295862-0dd6-4b82-9b58-5e46f38f7424")
 		(sheetname "/")
-		(sheetfile "2wd_camera_robot.kicad_sch")
+		(sheetfile "2wd_camera_robot_neo.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 -0.735)
@@ -5183,7 +5183,7 @@
 		)
 		(path "/8dd437d9-e7f1-43be-87c1-7090ec886ab7")
 		(sheetname "/")
-		(sheetfile "2wd_camera_robot.kicad_sch")
+		(sheetfile "2wd_camera_robot_neo.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -3.65 -2.75)
@@ -5534,7 +5534,7 @@
 		(property ki_fp_filters "SOT?23*")
 		(path "/af1663a4-3c21-4926-9847-e375c8445a93")
 		(sheetname "/")
-		(sheetfile "2wd_camera_robot.kicad_sch")
+		(sheetfile "2wd_camera_robot_neo.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.9 1.61)
@@ -5821,7 +5821,7 @@
 		)
 		(path "/64f07e7f-cdab-46ec-aa6b-89535b5b471f")
 		(sheetname "/")
-		(sheetfile "2wd_camera_robot.kicad_sch")
+		(sheetfile "2wd_camera_robot_neo.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start 0.76 -1.58)
@@ -6096,7 +6096,7 @@
 		(property ki_fp_filters "TerminalBlock*:*")
 		(path "/f5ca891d-bd3b-4144-9d70-7f1740258546")
 		(sheetname "/")
-		(sheetfile "2wd_camera_robot.kicad_sch")
+		(sheetfile "2wd_camera_robot_neo.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start 4.16 3.22)
@@ -6480,7 +6480,7 @@
 		)
 		(path "/93e4a867-94bc-424e-9930-0f5116744320")
 		(sheetname "/")
-		(sheetfile "2wd_camera_robot.kicad_sch")
+		(sheetfile "2wd_camera_robot_neo.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -3.65 -2.75)
@@ -6740,7 +6740,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/d4f2586f-0a25-4a9a-bc6a-43c868e2a21c")
 		(sheetname "/")
-		(sheetfile "2wd_camera_robot.kicad_sch")
+		(sheetfile "2wd_camera_robot_neo.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 -0.735)
@@ -6904,7 +6904,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/ea212131-b6f8-4c65-975c-636d4450d1b9")
 		(sheetname "/")
-		(sheetfile "2wd_camera_robot.kicad_sch")
+		(sheetfile "2wd_camera_robot_neo.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 0.735)
@@ -7069,7 +7069,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/5a26f10b-6e30-41b6-895a-ae2054a820f8")
 		(sheetname "/")
-		(sheetfile "2wd_camera_robot.kicad_sch")
+		(sheetfile "2wd_camera_robot_neo.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261253 -0.735)
@@ -7224,7 +7224,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/684b54cc-b766-4028-b1fc-8d6d2f09e0c1")
 		(sheetname "/")
-		(sheetfile "2wd_camera_robot.kicad_sch")
+		(sheetfile "2wd_camera_robot_neo.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 0.735)
@@ -7388,7 +7388,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/391dc389-a1c7-428b-a7d8-7a353ac25604")
 		(sheetname "/")
-		(sheetfile "2wd_camera_robot.kicad_sch")
+		(sheetfile "2wd_camera_robot_neo.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 -0.735)
@@ -7551,7 +7551,7 @@
 		)
 		(path "/26aa7e0b-e1a4-4d67-8ace-41a59c67a812")
 		(sheetname "/")
-		(sheetfile "2wd_camera_robot.kicad_sch")
+		(sheetfile "2wd_camera_robot_neo.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -3.65 -2.75)
@@ -7810,7 +7810,7 @@
 		)
 		(path "/1153f575-cdb4-434e-bf07-a52c86ec5a31")
 		(sheetname "/")
-		(sheetfile "2wd_camera_robot.kicad_sch")
+		(sheetfile "2wd_camera_robot_neo.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -3.65 -2.75)
@@ -8070,7 +8070,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/e0bcb013-07a7-4ce2-a54e-cdb434ce4e27")
 		(sheetname "/")
-		(sheetfile "2wd_camera_robot.kicad_sch")
+		(sheetfile "2wd_camera_robot_neo.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 -0.735)
@@ -8234,7 +8234,7 @@
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/6c262b99-d043-44f3-97b8-a1728281cb59")
 		(sheetname "/")
-		(sheetfile "2wd_camera_robot.kicad_sch")
+		(sheetfile "2wd_camera_robot_neo.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start 1 -0.96)
@@ -8558,7 +8558,7 @@
 		)
 		(path "/e4d329af-7eba-4118-a0b5-71d8a428ed71")
 		(sheetname "/")
-		(sheetfile "2wd_camera_robot.kicad_sch")
+		(sheetfile "2wd_camera_robot_neo.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start -4.21 1.14)
@@ -8868,7 +8868,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/920c7c1f-4279-467d-b435-be9c3a1673d0")
 		(sheetname "/")
-		(sheetfile "2wd_camera_robot.kicad_sch")
+		(sheetfile "2wd_camera_robot_neo.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261253 -0.735001)
@@ -9022,7 +9022,7 @@
 		)
 		(path "/a2b6a107-7769-422b-a73b-cb04e51b9ec7")
 		(sheetname "/")
-		(sheetfile "2wd_camera_robot.kicad_sch")
+		(sheetfile "2wd_camera_robot_neo.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start -4.21 1.14)
@@ -9330,7 +9330,7 @@
 		)
 		(path "/0298f13d-43cd-406d-b890-36162488e6b1")
 		(sheetname "/")
-		(sheetfile "2wd_camera_robot.kicad_sch")
+		(sheetfile "2wd_camera_robot_neo.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -3.65 -2.75)
@@ -9588,7 +9588,7 @@
 		)
 		(path "/0151e4c5-ae9b-444c-89f7-0b73d8b315b6")
 		(sheetname "/")
-		(sheetfile "2wd_camera_robot.kicad_sch")
+		(sheetfile "2wd_camera_robot_neo.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -2.413 -1.9812)
@@ -9873,7 +9873,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/8a435869-e989-474a-b558-f0f10d52f6a2")
 		(sheetname "/")
-		(sheetfile "2wd_camera_robot.kicad_sch")
+		(sheetfile "2wd_camera_robot_neo.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261252 0.735)
@@ -10038,7 +10038,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/b369292e-7d79-47bf-9fbf-e6e68a016574")
 		(sheetname "/")
-		(sheetfile "2wd_camera_robot.kicad_sch")
+		(sheetfile "2wd_camera_robot_neo.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261253 -0.735)
@@ -10192,7 +10192,7 @@
 		)
 		(path "/562cd163-ae30-4fe0-a48e-7349fcf412c0")
 		(sheetname "/")
-		(sheetfile "2wd_camera_robot.kicad_sch")
+		(sheetfile "2wd_camera_robot_neo.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -3.65 -2.75)
@@ -10452,7 +10452,7 @@
 		(property ki_fp_filters "TerminalBlock*:*")
 		(path "/1acee0e3-c315-4e18-a22d-4736a734ba03")
 		(sheetname "/")
-		(sheetfile "2wd_camera_robot.kicad_sch")
+		(sheetfile "2wd_camera_robot_neo.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start -1.8 2.66)
@@ -10872,7 +10872,7 @@
 		)
 		(path "/08126016-aa6c-488c-8568-ab384575f4cc")
 		(sheetname "/")
-		(sheetfile "2wd_camera_robot.kicad_sch")
+		(sheetfile "2wd_camera_robot_neo.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -3.65 -2.75)
@@ -11131,7 +11131,7 @@
 		)
 		(path "/7a17e2ff-b94d-4aeb-b4b1-908db0c11aff")
 		(sheetname "/")
-		(sheetfile "2wd_camera_robot.kicad_sch")
+		(sheetfile "2wd_camera_robot_neo.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -3.65 -2.75)
@@ -11394,7 +11394,7 @@
 		(property ki_fp_filters "SOT?23*")
 		(path "/91b7d999-0a12-47ed-b415-9a4d5703574e")
 		(sheetname "/")
-		(sheetfile "2wd_camera_robot.kicad_sch")
+		(sheetfile "2wd_camera_robot_neo.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start 0.76 -1.58)
@@ -11790,7 +11790,7 @@
 		(property ki_fp_filters "SOT?23?5*")
 		(path "/bda84443-c91f-4b62-bde7-4beee3e2b899")
 		(sheetname "/")
-		(sheetfile "2wd_camera_robot.kicad_sch")
+		(sheetfile "2wd_camera_robot_neo.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.9 1.61)
@@ -12065,7 +12065,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/5074c3f2-9229-410a-a5b1-e7870d2526af")
 		(sheetname "/")
-		(sheetfile "2wd_camera_robot.kicad_sch")
+		(sheetfile "2wd_camera_robot_neo.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 -0.735)
@@ -12229,7 +12229,7 @@
 		(property ki_fp_filters "TerminalBlock*:*")
 		(path "/b4354607-2a83-41be-9388-73ff42345ebc")
 		(sheetname "/")
-		(sheetfile "2wd_camera_robot.kicad_sch")
+		(sheetfile "2wd_camera_robot_neo.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start -1.8 2.66)
@@ -12652,7 +12652,7 @@
 		(property ki_fp_filters "USB*C*Receptacle*")
 		(path "/c858c4d7-4332-4ad8-88a2-8b3f9a7e5f42")
 		(sheetname "/")
-		(sheetfile "2wd_camera_robot.kicad_sch")
+		(sheetfile "2wd_camera_robot_neo.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start 4.58 2)
@@ -12984,7 +12984,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/f803a03f-36e0-472e-8055-cab60d0a19ed")
 		(sheetname "/")
-		(sheetfile "2wd_camera_robot.kicad_sch")
+		(sheetfile "2wd_camera_robot_neo.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261252 0.735)
@@ -13149,7 +13149,7 @@
 		(property ki_fp_filters "CP_*")
 		(path "/cb9d4e82-3a06-4049-b216-0c50021248d4")
 		(sheetname "/")
-		(sheetfile "2wd_camera_robot.kicad_sch")
+		(sheetfile "2wd_camera_robot_neo.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -2.345563 3.41)
@@ -13604,7 +13604,7 @@
 		)
 		(path "/0dd1fc1f-bc1f-4d81-972f-1a4393114cfc")
 		(sheetname "/")
-		(sheetfile "2wd_camera_robot.kicad_sch")
+		(sheetfile "2wd_camera_robot_neo.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start 0.76 -1.58)
@@ -13877,7 +13877,7 @@
 		)
 		(path "/9219f573-869e-4292-8ed1-ea1226b65a7b")
 		(sheetname "/")
-		(sheetfile "2wd_camera_robot.kicad_sch")
+		(sheetfile "2wd_camera_robot_neo.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -2.413 -1.9812)
@@ -14164,7 +14164,7 @@
 		(property ki_fp_filters "BUZZER-*")
 		(path "/f79997fc-0efa-49d8-a958-8b644b1e9e8a")
 		(sheetname "/")
-		(sheetfile "2wd_camera_robot.kicad_sch")
+		(sheetfile "2wd_camera_robot_neo.kicad_sch")
 		(attr through_hole)
 		(fp_arc
 			(start -3.9 1.499999)
@@ -14344,7 +14344,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/f2bfc08e-5b24-4d7b-be30-5b8003085621")
 		(sheetname "/")
-		(sheetfile "2wd_camera_robot.kicad_sch")
+		(sheetfile "2wd_camera_robot_neo.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 -0.735)
@@ -14535,7 +14535,7 @@
 		(property ki_fp_filters "CP_*")
 		(path "/76319ed4-9d08-4175-aac7-518d68973de8")
 		(sheetname "/")
-		(sheetfile "2wd_camera_robot.kicad_sch")
+		(sheetfile "2wd_camera_robot_neo.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -2.345563 3.41)
@@ -14989,7 +14989,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/d55ab922-7c68-4c19-9cfe-0bcec20f9717")
 		(sheetname "/")
-		(sheetfile "2wd_camera_robot.kicad_sch")
+		(sheetfile "2wd_camera_robot_neo.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261253 -0.735)
@@ -15145,7 +15145,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/bb13f3d2-9d75-4ace-b0ac-d50de8612d69")
 		(sheetname "/")
-		(sheetfile "2wd_camera_robot.kicad_sch")
+		(sheetfile "2wd_camera_robot_neo.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 -0.735)
@@ -15309,7 +15309,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/4face4ba-6152-4ab3-84fd-b78c0538ab54")
 		(sheetname "/")
-		(sheetfile "2wd_camera_robot.kicad_sch")
+		(sheetfile "2wd_camera_robot_neo.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 -0.735)
@@ -15473,7 +15473,7 @@
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/09822f3a-1c89-4f57-9a4c-e0f62480ab93")
 		(sheetname "/")
-		(sheetfile "2wd_camera_robot.kicad_sch")
+		(sheetfile "2wd_camera_robot_neo.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -1.86 0.96)
@@ -15668,7 +15668,7 @@
 		(property ki_fp_filters "SolderJumper*Open*")
 		(path "/43998f91-e923-48ac-b3fa-e3ec3f9e777a")
 		(sheetname "/")
-		(sheetfile "2wd_camera_robot.kicad_sch")
+		(sheetfile "2wd_camera_robot_neo.kicad_sch")
 		(attr through_hole exclude_from_pos_files exclude_from_bom)
 		(fp_line
 			(start -1.397 1.016)
@@ -15888,7 +15888,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/241d741f-780f-48f4-bed4-05d441a70dca")
 		(sheetname "/")
-		(sheetfile "2wd_camera_robot.kicad_sch")
+		(sheetfile "2wd_camera_robot_neo.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.26125 -0.735002)
@@ -16047,7 +16047,7 @@
 		)
 		(path "/5cb45b28-d52b-4b13-8322-9ce4c60ce65d")
 		(sheetname "/")
-		(sheetfile "2wd_camera_robot.kicad_sch")
+		(sheetfile "2wd_camera_robot_neo.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start 3.65 -2.75)
@@ -16311,7 +16311,7 @@
 		)
 		(path "/0e81df9d-5e84-4e5a-86b7-b08fad1b4ec0")
 		(sheetname "/")
-		(sheetfile "2wd_camera_robot.kicad_sch")
+		(sheetfile "2wd_camera_robot_neo.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start 3.65 -2.75)
@@ -16575,7 +16575,7 @@
 		)
 		(path "/b9336b7f-9898-433b-965f-69ac0ffc0ffe")
 		(sheetname "/")
-		(sheetfile "2wd_camera_robot.kicad_sch")
+		(sheetfile "2wd_camera_robot_neo.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start 3.65 -2.75)
@@ -16839,7 +16839,7 @@
 		)
 		(path "/8ea666ed-01fa-4b14-9d5b-cfaa6ee05351")
 		(sheetname "/")
-		(sheetfile "2wd_camera_robot.kicad_sch")
+		(sheetfile "2wd_camera_robot_neo.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start 3.65 -2.75)
@@ -17105,7 +17105,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/e6996b80-bec3-4986-ba6b-f3de78f7a67c")
 		(sheetname "/")
-		(sheetfile "2wd_camera_robot.kicad_sch")
+		(sheetfile "2wd_camera_robot_neo.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261251 -0.735001)
@@ -17266,7 +17266,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/a4fe044d-3bf8-498c-9891-69d4c08daaa8")
 		(sheetname "/")
-		(sheetfile "2wd_camera_robot.kicad_sch")
+		(sheetfile "2wd_camera_robot_neo.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261253 -0.735)
@@ -17425,7 +17425,7 @@
 		)
 		(path "/2ea27010-a302-40d7-b6e6-47739eb53a90")
 		(sheetname "/")
-		(sheetfile "2wd_camera_robot.kicad_sch")
+		(sheetfile "2wd_camera_robot_neo.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start 3.65 -2.75)
@@ -17691,7 +17691,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/e4602c32-c1d7-46c0-96f8-13cc6b443bd0")
 		(sheetname "/")
-		(sheetfile "2wd_camera_robot.kicad_sch")
+		(sheetfile "2wd_camera_robot_neo.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261251 -0.735001)
@@ -17852,7 +17852,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/9bfe4517-665c-4265-a9ef-5d70a7dacd08")
 		(sheetname "/")
-		(sheetfile "2wd_camera_robot.kicad_sch")
+		(sheetfile "2wd_camera_robot_neo.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261253 -0.735)
@@ -18011,7 +18011,7 @@
 		)
 		(path "/c4b94748-9e9c-4fa8-9230-609e1c2be609")
 		(sheetname "/")
-		(sheetfile "2wd_camera_robot.kicad_sch")
+		(sheetfile "2wd_camera_robot_neo.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -3.65 2.75)
@@ -18277,7 +18277,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/f304445e-d8af-4c3d-ad43-aec1eb3b3094")
 		(sheetname "/")
-		(sheetfile "2wd_camera_robot.kicad_sch")
+		(sheetfile "2wd_camera_robot_neo.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261251 -0.735001)
@@ -18436,7 +18436,7 @@
 		)
 		(path "/4e90f722-64dc-4588-9944-06561494cd3c")
 		(sheetname "/")
-		(sheetfile "2wd_camera_robot.kicad_sch")
+		(sheetfile "2wd_camera_robot_neo.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start 3.65 -2.75)
@@ -18700,7 +18700,7 @@
 		)
 		(path "/d2dbf513-e78f-4a64-a95d-dee24df89d59")
 		(sheetname "/")
-		(sheetfile "2wd_camera_robot.kicad_sch")
+		(sheetfile "2wd_camera_robot_neo.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -3.65 2.75)
@@ -18964,7 +18964,7 @@
 		)
 		(path "/fa179f4b-e823-450f-a8da-eb05df8659de")
 		(sheetname "/")
-		(sheetfile "2wd_camera_robot.kicad_sch")
+		(sheetfile "2wd_camera_robot_neo.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -3.65 2.75)
@@ -19228,7 +19228,7 @@
 		)
 		(path "/67ac13cd-e5c1-4875-82f0-816e20571acc")
 		(sheetname "/")
-		(sheetfile "2wd_camera_robot.kicad_sch")
+		(sheetfile "2wd_camera_robot_neo.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -3.65 2.75)
@@ -22770,7 +22770,7 @@
 			)
 		)
 	)
-	(gr_text "WORKSHOP-DIY - ID-02\n10/12/2026\n2wd_camera_robot v6.2"
+	(gr_text "WORKSHOP-DIY - ID-02\n10/12/2026\n2wd_camera_robot_neo v6.2"
 		(at 107.81 120.57 0)
 		(layer "F.SilkS")
 		(uuid "08eff922-46ff-44fe-b524-8b769a8559d6")
@@ -23179,7 +23179,7 @@
 			(justify mirror)
 		)
 	)
-	(gr_text "WORKSHOP-DIY - ID-02\n10/12/2026\n2wd_camera_robot v6.2"
+	(gr_text "WORKSHOP-DIY - ID-02\n10/12/2026\n2wd_camera_robot_neo v6.2"
 		(at 126.94 120.74 0)
 		(layer "B.SilkS")
 		(uuid "fd4b8639-0c98-4e19-9abb-336e389e5efa")
