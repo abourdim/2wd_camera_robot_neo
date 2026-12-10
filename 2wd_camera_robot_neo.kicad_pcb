@@ -22550,6 +22550,72 @@
 			)
 		)
 	)
+	(gr_text "IO12"
+		(at 108.67 116.29 0)
+		(layer "F.SilkS")
+		(uuid "e9dd4edf-b8df-4645-86e1-9c73a690e6b3")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(gr_text "IO13"
+		(at 108.67 118.83 0)
+		(layer "F.SilkS")
+		(uuid "724b4006-da02-4b66-b43a-0da8c01dd110")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(gr_text "IO15"
+		(at 108.67 121.37 0)
+		(layer "F.SilkS")
+		(uuid "e4237c58-0ecb-4847-bf64-aab11c6faabf")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(gr_text "IO0"
+		(at 126.73 116.29 0)
+		(layer "F.SilkS")
+		(uuid "297d06a0-3150-4b69-b4fd-ef32e5ecf2d8")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(gr_text "GND"
+		(at 126.73 118.83 0)
+		(layer "F.SilkS")
+		(uuid "92587b1a-b1e3-46ba-a155-05ee0ed42bdd")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(gr_text "VCC"
+		(at 126.73 121.37 0)
+		(layer "F.SilkS")
+		(uuid "50171a9f-9705-4ee8-a8d6-d53b8259b780")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
 	(gr_text "5V"
 		(at 108.27 111.21 0)
 		(layer "F.SilkS")
@@ -22771,7 +22837,7 @@
 		)
 	)
 	(gr_text "WORKSHOP-DIY - ID-02\n10/12/2026\n2wd_camera_robot_neo v1"
-		(at 107.81 120.57 0)
+		(at 107.61 135.92 0)
 		(layer "F.SilkS")
 		(uuid "08eff922-46ff-44fe-b524-8b769a8559d6")
 		(effects
@@ -23180,7 +23246,7 @@
 		)
 	)
 	(gr_text "WORKSHOP-DIY - ID-02\n10/12/2026\n2wd_camera_robot_neo v1"
-		(at 126.94 120.74 0)
+		(at 123.86 136.84 0)
 		(layer "B.SilkS")
 		(uuid "fd4b8639-0c98-4e19-9abb-336e389e5efa")
 		(effects
